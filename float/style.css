@@ -1,0 +1,27 @@
+h1, p, div { 
+    width: 800px;
+    background: yellowgreen;
+    margin: 10px auto;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+img{
+  width: 128px;
+  height: 128px;
+
+}
+.left{
+    float:left;
+}
+.right{
+    float:right;
+
+}
+.columna{
+    width: 48%
+}
+
+h1{
+    
+    clear:both;
+
+}

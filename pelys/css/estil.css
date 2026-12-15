@@ -1,0 +1,43 @@
+body{
+    background-color: #222;
+    color:white;
+    font-family:Helvetica, sans-serif;
+}
+
+header{
+    background-color: black;
+    margin: 20px;
+}
+.logo {
+    width: 25px;
+    height: auto;
+    padding: 5px 20px;
+
+}
+header h1{
+    margin-bottom: 15px;
+}
+ nav a {
+    color:white;
+    margin-right:20px;
+
+ }
+ main{
+    padding: 20px;
+ }
+ h2{
+    margin-top:25px;
+    margin-bottom: 20px;
+ }
+
+ .contigut{
+     width: 100%;
+ }
+.pelicula{
+    float:left;
+    width:20%;
+    margin: 10px;
+
+}
+
+.caixa
